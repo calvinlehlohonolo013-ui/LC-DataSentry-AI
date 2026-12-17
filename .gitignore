@@ -1,0 +1,53 @@
+﻿# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# Local configuration
+application-local.properties
+application-secret.properties
+
+# Java and Gradle build files
+.gradle/
+**/.gradle/
+**/build/
+*.class
+
+# Node dependencies
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Backups and duplicate source bundles
+BACKUP*/
+LCDataSentryAI_SOURCE_BUNDLE/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated Android packages (publish these as GitHub Releases)
+*.apk
+*.aab
+
+# Exclude duplicate source archive
+LCDataSentryAI_SOURCE_BUNDLE.zip
+
+# Backup files and generated reports
+*.backup
+*_backup.java
+backend/reports/
+
+# Uploaded datasets
+backend/datasets/uploads/

@@ -1,0 +1,32 @@
+CustomerID,Name,Age,City,Salary
+201,Ana,25,Johannesburg,15000
+202,Ben,32,Pretoria,22000
+203,Cara,,Soweto,18000
+204,Dan,150,Durban,35000
+205,Eli,35,Cape Town,-500
+206,Gus,30,Benoni,24000
+206,Gina,31,Vereeniging,26000
+206,Gina,31,Vereeniging,26000
+207,Henry,28,Sandton,20000
+208,Thabo,22,Soweto,9000
+209,Lerato,24,Johannesburg,12000
+210,David,27,Pretoria,16000
+211,Naledi,29,Benoni,14000
+212,Peter,26,Durban,11000
+213,Michael,34,Johannesburg,28000
+214,Sarah,38,Pretoria,32000
+215,James,41,Cape Town,38000
+216,Nomsa,36,Soweto,25000
+217,Robert,44,Benoni,40000
+218,Grace,39,Durban,30000
+219,Samuel,48,Johannesburg,52000
+220,Elizabeth,52,Pretoria,60000
+221,Daniel,55,Cape Town,68000
+222,Patricia,46,Sandton,48000
+223,Joseph,58,Durban,75000
+224,Thandi,51,Soweto,55000
+225,William,61,Benoni,82000
+226,Precious,49,Vereeniging,58000
+227,George,57,Johannesburg,70000
+228,Mary,53,Pretoria,65000
+229,Andile,45,Durban,45000
