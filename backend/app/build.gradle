@@ -47,6 +47,9 @@ application {
 springBoot {
     mainClass = 'com.lcdigital.datasentry.api.DataSentryApiApplication'
 }
+tasks.named('bootJar') {
+    mainClass = 'com.lcdigital.datasentry.api.DataSentryApiApplication'
+}
 
 tasks.named('run') {
     workingDir = rootProject.projectDir
