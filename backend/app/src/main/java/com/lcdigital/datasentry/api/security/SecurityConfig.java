@@ -40,7 +40,8 @@ public class SecurityConfig {
         configuration.setAllowedOrigins(List.of(
             "http://localhost:5500",
             "http://127.0.0.1:5500",
-            "https://appassets.androidplatform.net"
+            "https://appassets.androidplatform.net",
+            "https://calvinlehlohonolo013-ui.github.io"
         ));
 
         configuration.setAllowedMethods(List.of(

@@ -1,6 +1,6 @@
 "use strict";
 
-const API_BASE_URL = "http://localhost:8081";
+const API_BASE_URL = "https://lc-datasentry-ai-api.onrender.com";
 
 const loginForm = document.getElementById("loginForm");
 const registerForm = document.getElementById("registerForm");

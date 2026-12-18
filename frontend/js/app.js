@@ -2,7 +2,7 @@
 // Live dashboard and feature workspaces.
 // Developed by LC DIGITAL.
 
-const API_BASE_URL = "http://localhost:8081";
+const API_BASE_URL = "https://lc-datasentry-ai-api.onrender.com";
 
 const sidebar = document.getElementById("sidebar");
 const menuToggle = document.getElementById("menuToggle");
