@@ -8,10 +8,18 @@ plugins {
 group = 'com.lcdigital.datasentry'
 version = '1.0.0'
 
+def buildJavaVersion = providers.environmentVariable('DATASENTRY_BUILD_JAVA')
+    .map { it.toInteger() }
+    .getOrElse(19)
+
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(19)
+        languageVersion = JavaLanguageVersion.of(buildJavaVersion)
     }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 19
 }
 
 repositories {
@@ -51,3 +59,4 @@ tasks.named('bootRun') {
     mainClass = 'com.lcdigital.datasentry.api.DataSentryApiApplication'
     workingDir = rootProject.projectDir
 }
+

@@ -1,9 +1,10 @@
-FROM gradle:8.7-jdk19 AS build
+FROM gradle:8.14-jdk21 AS build
 WORKDIR /workspace
+ENV DATASENTRY_BUILD_JAVA=21
 COPY --chown=gradle:gradle . .
 RUN gradle :app:bootJar --no-daemon
 
-FROM eclipse-temurin:19-jre
+FROM eclipse-temurin:21-jre
 WORKDIR /app
 COPY --from=build /workspace/app/build/libs/*.jar app.jar
 EXPOSE 8081
